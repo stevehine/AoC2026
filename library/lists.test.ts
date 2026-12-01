@@ -1,4 +1,4 @@
-import { Lists } from "./list";
+import { Lists } from "./lists";
 
 describe("Some tests about lists", () => {
     test("A nice test", () => {

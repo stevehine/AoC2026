@@ -1,6 +1,6 @@
 import * as readline from "node:readline";
 import * as fs from "node:fs";
-import { Lists } from "./library/list";
+import { Lists } from "./library/lists";
 
 const input: string[] = [];
 
