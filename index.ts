@@ -1,6 +1,7 @@
 import * as readline from "node:readline";
 import * as fs from "node:fs";
 import { Lists } from "./library/lists";
+import { Waypoints } from "./library/waypoints";
 
 const input: string[] = [];
 
@@ -22,6 +23,13 @@ readline
 
                 }
                 break;
+            case "day2":
+                {
+                    const waypoints = new Waypoints(input);
+                    console.log(`Distance Travelled: ${waypoints.DistanceTravelled}`);
+                    console.log(`Maximum Possible Distance: ${waypoints.MaximumPossibleDistance}`);
+                    break;
+                }
             default:
                 console.log("You need to tell me which day to run");
         }
