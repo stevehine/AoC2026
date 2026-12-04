@@ -2,6 +2,7 @@ import * as readline from "node:readline";
 import * as fs from "node:fs";
 import { Lists } from "./library/lists";
 import { Waypoints } from "./library/waypoints";
+import { Forest } from "./library/forest";
 
 const input: string[] = [];
 
@@ -28,6 +29,13 @@ readline
                     const waypoints = new Waypoints(input);
                     console.log(`Distance Travelled: ${waypoints.DistanceTravelled}`);
                     console.log(`Maximum Possible Distance: ${waypoints.MaximumPossibleDistance}`);
+                    break;
+                }
+            case "day3":
+                {
+                    const forest = new Forest(input);
+                    console.log(`Squares: ${forest.numberOfSquares}`);
+                    console.log(`Rotatable Squares: ${forest.numberOfRotatableSquares}`);
                     break;
                 }
             default:

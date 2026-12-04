@@ -25,7 +25,6 @@ export class Waypoints {
             .reduce((steps, possibleWaypoint) => {
                 if (!this.directions.includes(possibleWaypoint))
                     return steps;
-
                 let visitCount = this.directions.filter(it => it === possibleWaypoint).length;
                 const dist = possibleWaypoint - currentWaypoint;
                 currentWaypoint = possibleWaypoint;
