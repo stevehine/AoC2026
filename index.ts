@@ -3,6 +3,7 @@ import * as fs from "node:fs";
 import { Lists } from "./library/lists";
 import { Waypoints } from "./library/waypoints";
 import { Forest } from "./library/forest";
+import { Barcodes } from "./library/barcodes";
 
 const input: string[] = [];
 
@@ -36,6 +37,13 @@ readline
                     const forest = new Forest(input);
                     console.log(`Squares: ${forest.numberOfSquares}`);
                     console.log(`Rotatable Squares: ${forest.numberOfRotatableSquares}`);
+                    break;
+                }
+            case "day4":
+                {
+                    const barcodes = new Barcodes(input);
+                    console.log(`Min Instructions: ${barcodes.totalInstructions}`);
+                    console.log(`Min big barcode Instructions: ${barcodes.totalMassiveInstructions}`);
                     break;
                 }
             default:
