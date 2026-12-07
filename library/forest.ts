@@ -15,7 +15,7 @@ export class Forest {
             const treesOnLine = this.trees.filter(it => it.y === tree.y && it.x > tree.x);
 
             treesOnLine.forEach(potential => {
-                var gap = potential.x - tree.x;
+                let gap = potential.x - tree.x;
                 if (this.trees
                     .some(it => it.x === tree.x && it.y === tree.y + gap)
                     && this.trees

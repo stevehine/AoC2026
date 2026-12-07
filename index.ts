@@ -4,6 +4,8 @@ import { Lists } from "./library/lists";
 import { Waypoints } from "./library/waypoints";
 import { Forest } from "./library/forest";
 import { Barcodes } from "./library/barcodes";
+import { Microwave } from "./library/microwave";
+import { Lighting } from "./library/lighting";
 
 const input: string[] = [];
 
@@ -44,6 +46,20 @@ readline
                     const barcodes = new Barcodes(input);
                     console.log(`Min Instructions: ${barcodes.totalInstructions}`);
                     console.log(`Min big barcode Instructions: ${barcodes.totalMassiveInstructions}`);
+                    break;
+                }
+            case "day5":
+                {
+                    const microwave = new Microwave(input);
+                    console.log(`total after 3 rounds: ${microwave.sumOfPossibleValuesManyPresses(3)}`);
+                    const microwave2 = new Microwave(input);
+                    console.log(`total after many rounds: ${microwave2.sumOfPossibleValuesManyPresses(Number.MAX_SAFE_INTEGER)}`);
+                    break;
+                }
+            case "day6":
+                {
+                    const lighting = new Lighting(input);
+                    console.log(`Center point is: ${lighting.centerPoint}`);
                     break;
                 }
             default:
